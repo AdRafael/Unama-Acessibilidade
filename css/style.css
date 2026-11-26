@@ -5,6 +5,8 @@ html{font-size:100%;scroll-padding-top:1rem}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-wrap:anywhere}
 a{color:var(--primary);text-underline-offset:.2em}
+:focus{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
+:focus:not(:focus-visible){outline:none}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
 main:focus{outline:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -61,3 +63,4 @@ footer li a{display:inline-block;padding:.35rem 0}
 .faq button[aria-expanded="true"]{border-color:var(--primary)}
 .faq .panel{padding:1rem;border:2px solid var(--border);border-top:0}
 .faq .panel[hidden]{display:none}
+.nav ul.tools{gap:.5rem}

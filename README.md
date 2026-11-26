@@ -9,7 +9,7 @@ sobre acessibilidade web (WCAG 2.2 e eMAG).
 > vocacional e a tela de login são dados de demonstração. O brasão (`assets/images/unama-logo.png`)
 > foi fornecido pelos autores; é marca da UNAMA e não é coberto pela licença deste repositório.
 
-## Protótipo 
+## O que o protótipo mostra
 
 Páginas (estrutura abaixo): início, busca de cursos, detalhe do curso, inscrição, login,
 confirmação de envio e teste vocacional. Recursos de acessibilidade aplicados:
@@ -52,7 +52,7 @@ O site é estático (HTML, CSS e JavaScript), sem dependências nem etapa de bui
 **Opção 2: servidor local** (recomendado para testar como em produção):
 
 ```bash
-git clone https://github.com/<AdRafael>/<Unama-Acessibilidade>.git
+git clone https://github.com/<usuario>/<repositorio>.git
 cd <repositorio>
 python3 -m http.server 8000
 ```
@@ -68,13 +68,13 @@ Acesse <http://localhost:8000>.
    git add .
    git commit -m "Primeira versão do protótipo acessível"
    git branch -M main
-   git remote add origin https://github.com/<AdRafael>/<Unama-Acessibilidade>.git
+   git remote add origin https://github.com/<usuario>/<repositorio>.git
    git push -u origin main
    ```
 
 2. No repositório: **Settings → Pages → Build and deployment → Deploy from a branch**,
    escolha a branch `main` e a pasta `/ (root)`.
-3. Aguarde a publicação. O endereço será `https://<AdRafael>.github.io/<Unama-Acessibilidade>/`.
+3. Aguarde a publicação. O endereço será `https://<usuario>.github.io/<repositorio>/`.
 
 Todos os links do site são relativos, então funcionam em subpasta.
 
@@ -104,8 +104,8 @@ HTML5, CSS3 e JavaScript puro (ES5), sem bibliotecas externas e sem requisiçõe
 Código sob licença MIT (ver [`LICENSE`](LICENSE)). Nomes, marcas e conteúdos institucionais
 da UNAMA pertencem aos seus titulares e não são cobertos por esta licença.
 
-## Autores 
+## Autores e como citar
 
-[Filipe Augusto C. Silva, André Vinícyus de O. Cruz, Adison R. S. Teixeira, Felipe G. de Sousa], UNAMA, 2026. 
+[NOME DOS AUTORES], [instituição], 2026. Preencha com a referência do artigo quando publicado.
 
 Contribuições: veja [`CONTRIBUTING.md`](CONTRIBUTING.md).
