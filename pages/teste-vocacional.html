@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teste vocacional | UNAMA</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Pular para o conteúdo principal</a>
+<header>
+  <div class="bar"><div class="wrap">
+    <p>Telefone: <a href="tel:08002819992">0800 281 9992</a></p>
+    <div class="tools" id="tools" role="group" aria-label="Ferramentas de acessibilidade" hidden>
+      <button type="button" id="fm" aria-label="Diminuir tamanho do texto">A−</button>
+      <button type="button" id="fp" aria-label="Aumentar tamanho do texto">A+</button>
+      <button type="button" id="ct" aria-pressed="false">Alto contraste</button>
+    </div>
+  </div></div>
+  <nav class="nav" aria-label="Principal"><div class="wrap">
+    <a class="logo" href="../index.html" aria-label="UNAMA, página inicial"><img src="../assets/images/unama-logo.png" alt="">UNAMA</a>
+    <ul>
+      <li><a href="../index.html">Início</a></li>
+      <li><a href="../pages/cursos.html">Cursos</a></li>
+      <li><a href="../pages/teste-vocacional.html" aria-current="page">Teste vocacional</a></li>
+    </ul>
+    <div class="tools"><a class="btn alt" href="../pages/login.html">Área do candidato</a><a class="btn" href="../pages/inscricao.html">Inscreva-se</a></div>
+  </div></nav>
+</header>
+<main id="main" tabindex="-1">
+<h1>Teste vocacional</h1>
+<p class="lead">Responda às 4 perguntas para descobrir a área com mais afinidade com você.</p>
+<form class="form" id="teste" novalidate aria-label="Teste vocacional">
+<div class="erros" tabindex="-1" hidden></div>
+<div id="perguntas" style="display:grid;gap:1.25rem"></div>
+<button type="submit">Ver resultado</button>
+</form>
+<div class="box" id="resultado-tv" hidden style="margin-top:1.5rem"></div>
+</main>
+<footer>
+  <div class="wrap cols">
+    <div><p class="logo" style="margin:0 0 .5rem">UNAMA</p><p class="hint">Protótipo acadêmico de site acessível (WCAG 2.2). Não substitui o site oficial.</p></div>
+    <nav aria-labelledby="fn"><h2 id="fn" style="font-size:1.1rem">Navegação</h2><ul>
+      <li><a href="../pages/cursos.html">Cursos</a></li>
+      <li><a href="../pages/teste-vocacional.html">Teste vocacional</a></li>
+      <li><a href="../pages/inscricao.html">Inscrição</a></li>
+      <li><a href="../pages/login.html">Área do candidato</a></li>
+    </ul></nav>
+    <nav aria-labelledby="fo"><h2 id="fo" style="font-size:1.1rem">Site oficial</h2><ul><li><a href="https://vest.unama.br/">vest.unama.br</a></li></ul></nav>
+  </div>
+</footer>
+<script src="../js/script.js"></script>
+</body>
+</html>

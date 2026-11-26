@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscrição | UNAMA</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Pular para o conteúdo principal</a>
+<header>
+  <div class="bar"><div class="wrap">
+    <p>Telefone: <a href="tel:08002819992">0800 281 9992</a></p>
+    <div class="tools" id="tools" role="group" aria-label="Ferramentas de acessibilidade" hidden>
+      <button type="button" id="fm" aria-label="Diminuir tamanho do texto">A−</button>
+      <button type="button" id="fp" aria-label="Aumentar tamanho do texto">A+</button>
+      <button type="button" id="ct" aria-pressed="false">Alto contraste</button>
+    </div>
+  </div></div>
+  <nav class="nav" aria-label="Principal"><div class="wrap">
+    <a class="logo" href="../index.html" aria-label="UNAMA, página inicial"><img src="../assets/images/unama-logo.png" alt="">UNAMA</a>
+    <ul>
+      <li><a href="../index.html">Início</a></li>
+      <li><a href="../pages/cursos.html">Cursos</a></li>
+      <li><a href="../pages/teste-vocacional.html">Teste vocacional</a></li>
+    </ul>
+    <div class="tools"><a class="btn alt" href="../pages/login.html">Área do candidato</a><a class="btn" href="../pages/inscricao.html">Inscreva-se</a></div>
+  </div></nav>
+</header>
+<main id="main" tabindex="-1">
+<h1>Inscrição</h1>
+<p class="lead">Todos os campos são obrigatórios.</p>
+<form class="form" id="inscricao" novalidate aria-label="Formulário de inscrição">
+<div class="erros" tabindex="-1" hidden></div>
+<div class="field">
+  <label for="nome">Nome completo</label>
+  <input type="text" id="nome" name="nome" autocomplete="name" aria-describedby="nome-erro">
+  <p class="erro" id="nome-erro"></p>
+</div>
+<div class="field">
+  <label for="email">E-mail</label>
+  <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-erro"><p class="erro" id="email-erro"></p>
+</div>
+<div class="field">
+  <label for="tel">Telefone com DDD</label>
+  <input type="tel" id="tel" name="tel" autocomplete="tel-national" inputmode="numeric" aria-describedby="tel-dica tel-erro">
+  <p class="hint" id="tel-dica">Somente números. Exemplo: 91999998888.</p><p class="erro" id="tel-erro"></p>
+</div>
+<div class="field">
+  <label for="curso-sel">Curso</label>
+  <select id="curso-sel" name="curso" aria-describedby="curso-sel-erro">
+    <option value="">Escolha um curso</option></select><p class="erro" id="curso-sel-erro"></p>
+  </div>
+<fieldset id="mod" aria-describedby="mod-erro">
+  <legend>Modalidade</legend>
+  <div class="opts row">
+    <label><input type="radio" id="mod-pres" name="modalidade" value="Presencial"> Presencial</label>
+    <label><input type="radio" name="modalidade" value="Semipresencial"> Semipresencial</label>
+    <label><input type="radio" name="modalidade" value="EAD"> EAD</label>
+  </div>
+  <p class="erro" id="mod-erro"></p>
+</fieldset>
+<div class="opts">
+  <label><input type="checkbox" id="aceite" aria-describedby="aceite-erro"> Li e aceito os termos de uso e a política de privacidade</label><p class="erro" id="aceite-erro"></p>
+</div>
+<button type="submit">Enviar inscrição</button>
+</form>
+</main>
+<footer>
+  <div class="wrap cols">
+    <div><p class="logo" style="margin:0 0 .5rem">UNAMA</p><p class="hint">Protótipo acadêmico de site acessível (WCAG 2.2). Não substitui o site oficial.</p></div>
+    <nav aria-labelledby="fn"><h2 id="fn" style="font-size:1.1rem">Navegação</h2><ul>
+      <li><a href="../pages/cursos.html">Cursos</a></li>
+      <li><a href="../pages/teste-vocacional.html">Teste vocacional</a></li>
+      <li><a href="../pages/inscricao.html">Inscrição</a></li>
+      <li><a href="../pages/login.html">Área do candidato</a></li>
+    </ul></nav>
+    <nav aria-labelledby="fo"><h2 id="fo" style="font-size:1.1rem">Site oficial</h2><ul><li><a href="https://vest.unama.br/">vest.unama.br</a></li></ul></nav>
+  </div>
+</footer>
+<script src="../js/script.js"></script>
+</body>
+</html>
