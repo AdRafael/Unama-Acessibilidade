@@ -104,7 +104,7 @@ HTML5, CSS3 e JavaScript puro (ES5), sem bibliotecas externas e sem requisiçõe
 Código sob licença MIT (ver [`LICENSE`](LICENSE)). Nomes, marcas e conteúdos institucionais
 da UNAMA pertencem aos seus titulares e não são cobertos por esta licença.
 
-## Autores e como citar
+## Autores 
 
 [Filipe Augusto C. Silva, André Vinícyus de O. Cruz, Adison R. S. Teixeira, Felipe G. de Sousa], UNAMA, 2026. 
 
