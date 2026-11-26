@@ -68,7 +68,7 @@ if(lista){
   "AC AL AM AP BA CE DF GO MA MG PA PB PE PI PR RJ RN RO RR RS SC SE SP TO".split(" ").forEach(function(u){uf.add(new Option(u,u))});
   uf.addEventListener("change",function(){
     var l=CIDADES[uf.value]||[];cid.length=0;
-    if(!uf.value){cid.add(new Option("Escolha um estado primeiro",""));cid.disabled=true;return}
+    if(!uf.value){cid.add(new Option("Escolha o estado",""));cid.disabled=true;return}
     cid.add(new Option(l.length?"Todas as cidades":"Nenhuma cidade na demonstração",""));
     l.forEach(function(x){cid.add(new Option(x,x))});cid.disabled=!l.length;
   });
